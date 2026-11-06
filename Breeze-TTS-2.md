@@ -15,6 +15,8 @@ Breeze TTS 2 is a set of downloadable text-to-speech weights: text goes in, spee
 
 Checked on 6 November 2026. The mechanism, commands, and memory figures come from the materials readable that day: the [inference repository](https://github.com/breezeblue-ai/breeze-tts), the [weight page](https://huggingface.co/BreezeBlue/Breeze-TTS-2), and the [project page](https://breezeblue.ai/breeze-tts-2).
 
+Related downloadable speech models on this wiki are [[Kokoro]], [[Qwen3-TTS]], and [[CosyVoice]].
+
 Think of one session in a studio. The text is the score. The voice description is the conductor's gesture. The reference clip is a take whose words must match the transcript. The model predicts a string of audio codes, and the bundled audio decoder turns those codes into a waveform. Change the gesture or the take, and the codes change, so the sound changes. The analogy only splits the inputs. The file you write is a waveform, not a score.
 
 ### Four inputs

@@ -27,7 +27,7 @@ In the November 2026 survey, a single generation from public products ran from a
 
 ### Two paths
 
-Closed models run in the vendor's own app or API. Names that kept showing up in public discussion through 2026 include OpenAI's Sora 2, Google's Veo 3.1, Kuaishou's Kling 3.0, ByteDance's Seedance, and products in the Runway and Luma line. They are often the steadier picture, and you pay for use. Without the weights you cannot reproduce that generation on your own machine, and you cannot fine-tune it yourself.
+Closed models run in the vendor's own app or API. Names that kept showing up in public discussion through 2026 include OpenAI's Sora 2, Google's Veo 3.1, Kuaishou's Kling 3.0, ByteDance's Seedance, and products in the Runway and Luma line. Separate notes here cover [[Sora]], [[Veo]], [[Kling]], [[Wan]], and [[LTX]]. They are often the steadier picture, and you pay for use. Without the weights you cannot reproduce that generation on your own machine, and you cannot fine-tune it yourself.
 
 Only downloadable weights go on your own GPU. Comparisons circulating in October 2026 kept returning to these:
 

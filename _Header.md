@@ -1,1 +1,1 @@
-**[[Model Notes|Home]]** · Notes on AI models · After writing, reread [[Style-Guide]]
+**[[Model Notes|Home]]** · Audio and video models · After writing, reread [[Style-Guide]]
