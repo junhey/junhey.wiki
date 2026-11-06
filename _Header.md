@@ -1,1 +1,1 @@
-**[[模型笔记|Home]]** · AI 与模型科普 · 写完对照 [[写作规范]]
+**[[Model Notes|Home]]** · Notes on AI models · After writing, reread [[Style-Guide]]

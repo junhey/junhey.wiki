@@ -1,25 +1,23 @@
-# 模型笔记
+# Model Notes
 
-这个 Wiki 用费曼学习法讲 AI 和模型：先说结论，再用带序号的论点把机制和用法讲清楚，最后留下一个今天就能做的动作。
+Short explainers on AI models. Each article opens with the conclusion, then numbered claims you can check against the body, and ends with one action you can finish today.
 
-写之前和写完之后都读 [[写作规范]]。那一页是本站的提示词，可以按规则扩展，不能随手加长。
+Read [[Style-Guide]] before you write, and again after the draft. That page is the prompt for this wiki. Add a rule only when it prevents a failure that already happened.
 
-## 文章
+## Articles
 
-- [[Ollama]]：在自己的电脑上下载并运行语言模型。Ollama 是播放器，模型要单独下载。
-- [[Breeze-TTS-2]]：一套可下载的中英文语音合成权重。代码与权重的许可不是同一件事。
-- [[视频生成模型]]：短视频模型怎么看。先分清能不能下载、许可、有没有声音，再看榜单。
+**Language**
 
-## 怎么读
+- [[Ollama]] — run a language model on your own computer. Ollama is the player. The model is a separate download.
 
-先读每篇的「1. 结论」和「2. 核心论点」。这两节能回答你的问题，再读正文里的步骤。材料都来自公开文档和公开比较，对照日期写在各篇正文里。
+**Speech**
 
-## 页面怎么分工
+- [[Breeze-TTS-2]] — downloadable weights that speak English and Chinese. The code license and the weight license are not the same document.
 
-| 文件 | 作用 |
-| --- | --- |
-| `_Header.md` | 站头原文。GitHub 不把它画在页面顶部，所以同样的一句也写在侧栏最上方 |
-| `_Sidebar.md` | 右侧导航，每页都在 |
-| `_Footer.md` | 页脚，每页都在 |
-| `Home.md` | 本页，目录 |
-| 其余 `.md` | 一篇文章，或 [[写作规范]] |
+**Video**
+
+- [[Video-Models]] — how to look at short-video models. Ask whether you can download the weights, what the license allows, and whether the clip has sound, before you read a leaderboard.
+
+## How to read
+
+Start with “1. Conclusion” and “2. Claims”. Read the steps in the body only when those two sections answer your question. Figures come from public docs and public comparisons. Each article records the date it was checked.

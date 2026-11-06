@@ -1,19 +1,21 @@
-# 模型笔记
+# Model Notes
 
-AI 与模型科普。先给结论，再给能核对的论点。
+Conclusion first. Then claims you can check.
 
-写完对照 [[写作规范]]。
+After writing, reread [[Style-Guide]].
 
-## 先读
+## Start here
 
-- [[写作规范]]
+- [[Style-Guide]]
 
-## 文章
+## Language
 
 - [[Ollama]]
+
+## Speech
+
 - [[Breeze-TTS-2]]
-- [[视频生成模型]]
 
-## 站
+## Video
 
-- [[Home]]
+- [[Video-Models]]
